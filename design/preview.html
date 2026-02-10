@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProtoHub Logo 预览</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            padding: 40px;
+        }
+        
+        h1 {
+            color: #1E3A8A;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        
+        .subtitle {
+            color: #64748B;
+            margin-bottom: 40px;
+            font-size: 16px;
+        }
+        
+        .logo-section {
+            margin-bottom: 60px;
+            padding: 30px;
+            background: #f8fafc;
+            border-radius: 8px;
+            border-left: 4px solid #2563EB;
+        }
+        
+        .logo-section h2 {
+            color: #1E40AF;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        
+        .logo-section p {
+            color: #64748B;
+            margin-bottom: 20px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        .logo-preview {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            background: white;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+            margin-top: 20px;
+        }
+        
+        .logo-preview.dark {
+            background: #1E293B;
+        }
+        
+        .color-palette {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .color-item {
+            text-align: center;
+        }
+        
+        .color-box {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .color-name {
+            font-size: 12px;
+            color: #64748B;
+            font-weight: 500;
+        }
+        
+        .color-code {
+            font-size: 11px;
+            color: #94a3b8;
+            font-family: 'Monaco', monospace;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .info-card {
+            padding: 20px;
+            background: white;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        .info-card h3 {
+            color: #1E40AF;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .info-card ul {
+            list-style: none;
+            color: #64748B;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        
+        .info-card li:before {
+            content: "✓ ";
+            color: #2563EB;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ProtoHub Logo 设计预览</h1>
+        <p class="subtitle">协议大全 - 专业的网络协议解析平台</p>
+        
+        <!-- 主 Logo -->
+        <div class="logo-section">
+            <h2>1. 主 Logo (logo-main.svg)</h2>
+            <p>垂直布局，适合首页展示、品牌宣传、文档封面等场景</p>
+            <div class="logo-preview">
+                <img src="logo-main.svg" alt="ProtoHub 主 Logo" style="max-width: 100%; height: auto;">
+            </div>
+        </div>
+        
+        <!-- 水平 Logo -->
+        <div class="logo-section">
+            <h2>2. 水平 Logo (logo-horizontal.svg)</h2>
+            <p>水平布局，适合网站导航栏、页头、移动端顶部等场景</p>
+            <div class="logo-preview">
+                <img src="logo-horizontal.svg" alt="ProtoHub 水平 Logo" style="max-width: 100%; height: auto;">
+            </div>
+        </div>
+        
+        <!-- 图标 -->
+        <div class="logo-section">
+            <h2>3. 图标版本 (logo-icon.svg)</h2>
+            <p>纯图标，适合应用图标、社交媒体头像等场景</p>
+            <div class="logo-preview">
+                <img src="logo-icon.svg" alt="ProtoHub 图标" style="width: 120px; height: 120px;">
+            </div>
+            <div class="logo-preview dark">
+                <img src="logo-icon.svg" alt="ProtoHub 图标" style="width: 120px; height: 120px;">
+            </div>
+        </div>
+        
+        <!-- Favicon -->
+        <div class="logo-section">
+            <h2>4. Favicon (logo-favicon.svg)</h2>
+            <p>网站图标，适合浏览器标签页使用</p>
+            <div class="logo-preview">
+                <img src="logo-favicon.svg" alt="ProtoHub Favicon" style="width: 32px; height: 32px;">
+                <span style="margin-left: 20px; color: #64748B; font-size: 14px;">32x32 像素</span>
+            </div>
+        </div>
+        
+        <!-- 色彩方案 -->
+        <div class="logo-section">
+            <h2>5. 色彩方案</h2>
+            <p>Logo 使用的标准颜色值</p>
+            <div class="color-palette">
+                <div class="color-item">
+                    <div class="color-box" style="background: #2563EB;"></div>
+                    <div class="color-name">主色</div>
+                    <div class="color-code">#2563EB</div>
+                </div>
+                <div class="color-item">
+                    <div class="color-box" style="background: #1E40AF;"></div>
+                    <div class="color-name">深色</div>
+                    <div class="color-code">#1E40AF</div>
+                </div>
+                <div class="color-item">
+                    <div class="color-box" style="background: #3B82F6;"></div>
+                    <div class="color-name">浅色</div>
+                    <div class="color-code">#3B82F6</div>
+                </div>
+                <div class="color-item">
+                    <div class="color-box" style="background: #1E3A8A;"></div>
+                    <div class="color-name">文字色</div>
+                    <div class="color-code">#1E3A8A</div>
+                </div>
+                <div class="color-item">
+                    <div class="color-box" style="background: #64748B;"></div>
+                    <div class="color-name">副标题</div>
+                    <div class="color-code">#64748B</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 设计说明 -->
+        <div class="logo-section">
+            <h2>6. 设计说明</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>视觉元素</h3>
+                    <ul>
+                        <li>中心六边形代表 Hex 数据</li>
+                        <li>周围节点象征网络协议</li>
+                        <li>连接线体现协议关联</li>
+                        <li>中心点表示数据流</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>设计特点</h3>
+                    <ul>
+                        <li>现代简约风格</li>
+                        <li>技术感强</li>
+                        <li>可缩放矢量格式</li>
+                        <li>适配多种场景</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>使用建议</h3>
+                    <ul>
+                        <li>SVG 格式，无损缩放</li>
+                        <li>支持深色模式</li>
+                        <li>可转换为 PNG/JPG</li>
+                        <li>详见 README.md</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

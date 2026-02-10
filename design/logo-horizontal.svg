@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563EB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E40AF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="hGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563EB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon section -->
+  <g transform="translate(40, 40)">
+    <!-- Center hexagon -->
+    <polygon points="0,-18 16,-9 16,9 0,18 -16,9 -16,-9" 
+             fill="url(#hGrad1)" 
+             stroke="#1E40AF" 
+             stroke-width="1.5"/>
+    
+    <!-- Surrounding connection nodes -->
+    <circle cx="0" cy="-30" r="5" fill="url(#hGrad2)" opacity="0.8"/>
+    <circle cx="26" cy="-15" r="5" fill="url(#hGrad2)" opacity="0.8"/>
+    <circle cx="26" cy="15" r="5" fill="url(#hGrad2)" opacity="0.8"/>
+    <circle cx="0" cy="30" r="5" fill="url(#hGrad2)" opacity="0.8"/>
+    <circle cx="-26" cy="15" r="5" fill="url(#hGrad2)" opacity="0.8"/>
+    <circle cx="-26" cy="-15" r="5" fill="url(#hGrad2)" opacity="0.8"/>
+    
+    <!-- Connection lines -->
+    <line x1="0" y1="-18" x2="0" y2="-30" stroke="#3B82F6" stroke-width="1.5" opacity="0.6"/>
+    <line x1="16" y1="-9" x2="26" y2="-15" stroke="#3B82F6" stroke-width="1.5" opacity="0.6"/>
+    <line x1="16" y1="9" x2="26" y2="15" stroke="#3B82F6" stroke-width="1.5" opacity="0.6"/>
+    <line x1="0" y1="18" x2="0" y2="30" stroke="#3B82F6" stroke-width="1.5" opacity="0.6"/>
+    <line x1="-16" y1="9" x2="-26" y2="15" stroke="#3B82F6" stroke-width="1.5" opacity="0.6"/>
+    <line x1="-16" y1="-9" x2="-26" y2="-15" stroke="#3B82F6" stroke-width="1.5" opacity="0.6"/>
+    
+    <!-- Center point -->
+    <circle cx="0" cy="0" r="2.5" fill="#FFFFFF"/>
+  </g>
+  
+  <!-- Text section -->
+  <g transform="translate(100, 0)">
+    <!-- ProtoHub main title -->
+    <text x="0" y="45" 
+          font-family="PingFang SC, Microsoft YaHei, SimHei, Arial, sans-serif" 
+          font-size="28" 
+          font-weight="bold" 
+          fill="#1E3A8A">
+      ProtoHub
+    </text>
+    
+    <!-- Subtitle: ???? -->
+    <text x="0" y="65" 
+          font-family="PingFang SC, Microsoft YaHei, SimHei, Arial, sans-serif" 
+          font-size="12" 
+          fill="#64748B">
+      &#x534F;&#x8BAE;&#x5927;&#x5168;
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-*
+
+# 环境与密钥（勿提交）
+.env
+.env.local
+.env.*.local
+*.pem
+secrets/
+
+# Python（若后续有脚本）
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+
+# Node（若后续有前端/工具链）
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+.next/
+.nuxt/
+
+# 日志与临时
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# 本地测试/草稿（按需取消注释）
+# test_create.txt
+# _news/
+
+# 构建与缓存
+.cache/
+*.cache
+.parcel-cache/
+
+# 系统与备份
+Thumbs.db
+Desktop.ini
+*.bak
+*.backup
